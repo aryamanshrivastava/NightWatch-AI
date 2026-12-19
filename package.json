@@ -1,0 +1,20 @@
+{
+  "name": "omega-agent-team",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "node index.js",
+    "test": "npm run sonarqube && node --test",
+    "sonarqube": "sonar-scanner-npm"
+  },
+  "dependencies": {
+    "@future-agi/omega-core": "latest",
+    "@future-agi/omega-memory": "latest",
+    "@future-agi/omega-sdk": "latest"
+  },
+  "devDependencies": {
+    "@sonar/scan": "^5.1.0"
+  },
+  "overrides": {
+    "node-forge": "1.4.5"
+  }
+}
