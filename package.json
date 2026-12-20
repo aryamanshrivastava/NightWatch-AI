@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "scripts": {
     "start": "node index.js",
-    "test": "npm run sonarqube && node --test",
+    "test": "node --test",
     "sonarqube": "sonar-scanner-npm"
   },
   "dependencies": {

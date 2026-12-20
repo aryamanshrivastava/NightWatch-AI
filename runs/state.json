@@ -1,5 +1,352 @@
 {
-  "issues": [],
-  "currentIndex": 0,
-  "results": []
+  "issues": [
+    {
+      "key": "AaKSO9D0r3C4QNlFGwVX",
+      "rule": "javascript:S9383",
+      "severity": "MAJOR",
+      "component": "aryamanshrivastava_night-shift:index.js",
+      "project": "aryamanshrivastava_night-shift",
+      "line": 68,
+      "hash": "73377e1e0d1751a7f97a777ee007d8ff",
+      "textRange": {
+        "startLine": 68,
+        "endLine": 68,
+        "startOffset": 0,
+        "endOffset": 7
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Promises must be awaited, end with a call to .catch, end with a call to .then with a rejection handler or be explicitly marked as ignored with the `void` operator.",
+      "effort": "5min",
+      "debt": "5min",
+      "assignee": "aryamanshrivastava-cix6Z@github",
+      "author": "shrivastavaaryaman0207@gmail.com",
+      "tags": [
+        "async",
+        "es2017",
+        "promise",
+        "type-dependent"
+      ],
+      "creationDate": "2026-12-20T06:54:41+0000",
+      "updateDate": "2026-12-20T06:55:06+0000",
+      "type": "BUG",
+      "organization": "aryamanshrivastava",
+      "codeVariants": [],
+      "cleanCodeAttribute": "LOGICAL",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "night-shift",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "c28277cb-fadf-451b-a3ed-77d4a68455ae",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    },
+    {
+      "key": "AaKSO9Dvr3C4QNlFGwVW",
+      "rule": "jssecurity:S5145",
+      "severity": "MINOR",
+      "component": "aryamanshrivastava_night-shift:src/state.js",
+      "project": "aryamanshrivastava_night-shift",
+      "line": 31,
+      "hash": "2d3d387e302891d1a5252da924eb9bf7",
+      "textRange": {
+        "startLine": 31,
+        "endLine": 31,
+        "startOffset": 10,
+        "endOffset": 13
+      },
+      "flows": [
+        {
+          "locations": [
+            {
+              "component": "aryamanshrivastava_night-shift:src/state.js",
+              "textRange": {
+                "startLine": 31,
+                "endLine": 31,
+                "startOffset": 10,
+                "endOffset": 13
+              },
+              "msg": "Sink: this invocation is not safe; a malicious value can be used as argument"
+            },
+            {
+              "component": "aryamanshrivastava_night-shift:src/state.js",
+              "textRange": {
+                "startLine": 31,
+                "endLine": 31,
+                "startOffset": 14,
+                "endOffset": 18
+              },
+              "msg": "A malicious value was previously assigned to field ‘line’"
+            },
+            {
+              "component": "aryamanshrivastava_night-shift:src/state.js",
+              "textRange": {
+                "startLine": 30,
+                "endLine": 30,
+                "startOffset": 8,
+                "endOffset": 12
+              },
+              "msg": "A malicious value can be assigned to field ‘line’"
+            },
+            {
+              "component": "aryamanshrivastava_night-shift:src/state.js",
+              "textRange": {
+                "startLine": 30,
+                "endLine": 30,
+                "startOffset": 15,
+                "endOffset": 42
+              },
+              "msg": "This concatenation can propagate malicious content to the newly created string"
+            },
+            {
+              "component": "aryamanshrivastava_night-shift:src/state.js",
+              "textRange": {
+                "startLine": 30,
+                "endLine": 30,
+                "startOffset": 31,
+                "endOffset": 38
+              },
+              "msg": "A malicious value was previously assigned to field ‘message’"
+            },
+            {
+              "component": "aryamanshrivastava_night-shift:src/state.js",
+              "textRange": {
+                "startLine": 27,
+                "endLine": 27,
+                "startOffset": 19,
+                "endOffset": 26
+              },
+              "msg": "A malicious value can be assigned to field ‘message’"
+            },
+            {
+              "component": "aryamanshrivastava_night-shift:index.js",
+              "textRange": {
+                "startLine": 47,
+                "endLine": 47,
+                "startOffset": 18,
+                "endOffset": 21
+              },
+              "msg": "Function call: Control is passed to this function, which is on the path to a security sink"
+            },
+            {
+              "component": "aryamanshrivastava_night-shift:index.js",
+              "textRange": {
+                "startLine": 47,
+                "endLine": 47,
+                "startOffset": 22,
+                "endOffset": 80
+              },
+              "msg": "This concatenation can propagate malicious content to the newly created string"
+            },
+            {
+              "component": "aryamanshrivastava_night-shift:index.js",
+              "textRange": {
+                "startLine": 47,
+                "endLine": 47,
+                "startOffset": 75,
+                "endOffset": 78
+              },
+              "msg": "A malicious value was previously assigned to field ‘key’"
+            },
+            {
+              "component": "aryamanshrivastava_night-shift:src/scanner.js",
+              "textRange": {
+                "startLine": 21,
+                "endLine": 21,
+                "startOffset": 30,
+                "endOffset": 34
+              },
+              "msg": "Source: when this remote server gets compromised, this response will contain malicious data"
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "aryamanshrivastava_night-shift:src/state.js",
+              "textRange": {
+                "startLine": 31,
+                "endLine": 31,
+                "startOffset": 10,
+                "endOffset": 13
+              },
+              "msg": "Sink: this invocation is not safe; a malicious value can be used as argument"
+            },
+            {
+              "component": "aryamanshrivastava_night-shift:src/state.js",
+              "textRange": {
+                "startLine": 31,
+                "endLine": 31,
+                "startOffset": 14,
+                "endOffset": 18
+              },
+              "msg": "A malicious value was previously assigned to field ‘line’"
+            },
+            {
+              "component": "aryamanshrivastava_night-shift:src/state.js",
+              "textRange": {
+                "startLine": 30,
+                "endLine": 30,
+                "startOffset": 8,
+                "endOffset": 12
+              },
+              "msg": "A malicious value can be assigned to field ‘line’"
+            },
+            {
+              "component": "aryamanshrivastava_night-shift:src/state.js",
+              "textRange": {
+                "startLine": 30,
+                "endLine": 30,
+                "startOffset": 15,
+                "endOffset": 42
+              },
+              "msg": "This concatenation can propagate malicious content to the newly created string"
+            },
+            {
+              "component": "aryamanshrivastava_night-shift:src/state.js",
+              "textRange": {
+                "startLine": 30,
+                "endLine": 30,
+                "startOffset": 31,
+                "endOffset": 38
+              },
+              "msg": "A malicious value was previously assigned to field ‘message’"
+            },
+            {
+              "component": "aryamanshrivastava_night-shift:src/state.js",
+              "textRange": {
+                "startLine": 27,
+                "endLine": 27,
+                "startOffset": 19,
+                "endOffset": 26
+              },
+              "msg": "A malicious value can be assigned to field ‘message’"
+            },
+            {
+              "component": "aryamanshrivastava_night-shift:index.js",
+              "textRange": {
+                "startLine": 63,
+                "endLine": 63,
+                "startOffset": 16,
+                "endOffset": 19
+              },
+              "msg": "Function call: Control is passed to this function, which is on the path to a security sink"
+            },
+            {
+              "component": "aryamanshrivastava_night-shift:index.js",
+              "textRange": {
+                "startLine": 63,
+                "endLine": 63,
+                "startOffset": 20,
+                "endOffset": 54
+              },
+              "msg": "This concatenation can propagate malicious content to the newly created string"
+            },
+            {
+              "component": "aryamanshrivastava_night-shift:index.js",
+              "textRange": {
+                "startLine": 63,
+                "endLine": 63,
+                "startOffset": 45,
+                "endOffset": 52
+              },
+              "msg": "A malicious value was previously assigned to field ‘message’"
+            },
+            {
+              "component": "aryamanshrivastava_night-shift:src/scanner.js",
+              "textRange": {
+                "startLine": 18,
+                "endLine": 18,
+                "startOffset": 20,
+                "endOffset": 95
+              },
+              "msg": "This concatenation can propagate malicious content to the newly created string"
+            },
+            {
+              "component": "aryamanshrivastava_night-shift:src/scanner.js",
+              "textRange": {
+                "startLine": 18,
+                "endLine": 18,
+                "startOffset": 89,
+                "endOffset": 93
+              },
+              "msg": "A malicious value was previously assigned to field ‘body’"
+            },
+            {
+              "component": "aryamanshrivastava_night-shift:src/scanner.js",
+              "textRange": {
+                "startLine": 17,
+                "endLine": 17,
+                "startOffset": 10,
+                "endOffset": 14
+              },
+              "msg": "A malicious value can be assigned to field ‘body’"
+            },
+            {
+              "component": "aryamanshrivastava_night-shift:src/scanner.js",
+              "textRange": {
+                "startLine": 17,
+                "endLine": 17,
+                "startOffset": 17,
+                "endOffset": 38
+              },
+              "msg": "A malicious value was previously assigned to field ‘value’"
+            },
+            {
+              "component": "aryamanshrivastava_night-shift:src/scanner.js",
+              "textRange": {
+                "startLine": 17,
+                "endLine": 17,
+                "startOffset": 32,
+                "endOffset": 36
+              },
+              "msg": "Source: when this remote server gets compromised, this response will contain malicious data"
+            }
+          ]
+        }
+      ],
+      "status": "OPEN",
+      "message": "Log Injection via unsanitized user input",
+      "effort": "30min",
+      "debt": "30min",
+      "assignee": "aryamanshrivastava-cix6Z@github",
+      "author": "shrivastavaaryaman0207@gmail.com",
+      "tags": [
+        "cwe"
+      ],
+      "creationDate": "2026-12-20T06:54:41+0000",
+      "updateDate": "2026-12-20T06:55:06+0000",
+      "type": "VULNERABILITY",
+      "organization": "aryamanshrivastava",
+      "codeVariants": [],
+      "cleanCodeAttribute": "COMPLETE",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "SECURITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "night-shift",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "c28277cb-fadf-451b-a3ed-77d4a68455ae",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    }
+  ],
+  "currentIndex": 1,
+  "results": [
+    {
+      "fixed": false,
+      "key": "AaKSO9D0r3C4QNlFGwVX",
+      "details": "Command failed: npm test\n"
+    }
+  ]
 }
