@@ -1,0 +1,118 @@
+2026-12-19T20:22:32.305Z No queued issues, fetching new ones...
+2026-12-19T20:22:32.794Z Critical error: SonarCloud API error: 400 
+2026-12-19T20:23:08.883Z No queued issues, fetching new ones...
+2026-12-19T20:23:09.363Z Critical error: SonarCloud API error: 400  - {"errors":[{"msg":"The \u0027organization\u0027 parameter is required when using an organization token"}]}
+2026-12-19T20:24:09.039Z No queued issues, fetching new ones...
+2026-12-19T20:24:09.475Z Critical error: SonarCloud API error: 400  - {"errors":[{"msg":"The \u0027organization\u0027 parameter is required when using an organization token"}]}
+2026-12-19T20:24:39.902Z No queued issues, fetching new ones...
+2026-12-19T20:24:40.333Z Scanned 0 safe issues for aryamanshrivastava_night-shift
+2026-12-19T20:24:40.335Z Morning report written to /Users/aryaman/Development/night-shift/runs/morning-report-2026-12-19.md
+2026-12-20T06:55:52.692Z No queued issues, fetching new ones...
+2026-12-20T06:55:53.351Z Scanned 2 safe issues for aryamanshrivastava_night-shift
+2026-12-20T06:55:53.352Z Processing issue 1/2: AaKSO9D0r3C4QNlFGwVX
+2026-12-20T06:55:53.353Z Running tirion for AaKSO9D0r3C4QNlFGwVX...
+2026-12-20T06:55:53.362Z Error fixing issue AaKSO9D0r3C4QNlFGwVX: Command failed: tirion --prompt "Fix SonarQube issue AaKSO9D0r3C4QNlFGwVX in aryamanshrivastava_night-shift:index.js: Promises must be awaited, end with a call to .catch, end with a call to .then with a rejection handler or be explicitly marked as ignored with the `void` operator."
+/bin/sh: void: command not found
+/bin/sh: tirion: command not found
+
+2026-12-20T06:55:53.363Z Failed to fix issue AaKSO9D0r3C4QNlFGwVX: Command failed: tirion --prompt "Fix SonarQube issue AaKSO9D0r3C4QNlFGwVX in aryamanshrivastava_night-shift:index.js: Promises must be awaited, end with a call to .catch, end with a call to .then with a rejection handler or be explicitly marked as ignored with the `void` operator."
+/bin/sh: void: command not found
+/bin/sh: tirion: command not found
+
+2026-12-20T06:55:53.363Z Processing issue 2/2: AaKSO9Dvr3C4QNlFGwVW
+2026-12-20T06:55:53.363Z Running tirion for AaKSO9Dvr3C4QNlFGwVW...
+2026-12-20T06:55:53.369Z Error fixing issue AaKSO9Dvr3C4QNlFGwVW: Command failed: tirion --prompt "Fix SonarQube issue AaKSO9Dvr3C4QNlFGwVW in aryamanshrivastava_night-shift:src/state.js: Log Injection via unsanitized user input"
+/bin/sh: tirion: command not found
+
+2026-12-20T06:55:53.369Z Failed to fix issue AaKSO9Dvr3C4QNlFGwVW: Command failed: tirion --prompt "Fix SonarQube issue AaKSO9Dvr3C4QNlFGwVW in aryamanshrivastava_night-shift:src/state.js: Log Injection via unsanitized user input"
+/bin/sh: tirion: command not found
+
+2026-12-20T06:55:53.370Z Morning report written to /Users/aryaman/Development/night-shift/runs/morning-report-2026-12-20.md
+2026-12-20T06:57:52.056Z No queued issues, fetching new ones...
+2026-12-20T06:57:52.681Z Scanned 2 safe issues for aryamanshrivastava_night-shift
+2026-12-20T06:57:52.682Z Processing issue 1/2: AaKSO9D0r3C4QNlFGwVX
+2026-12-20T06:57:52.683Z Running tirion for AaKSO9D0r3C4QNlFGwVX...
+2026-12-20T06:57:52.688Z Error fixing issue AaKSO9D0r3C4QNlFGwVX: spawn tirion ENOENT
+2026-12-20T06:57:52.688Z Failed to fix issue AaKSO9D0r3C4QNlFGwVX: spawn tirion ENOENT
+2026-12-20T06:57:52.689Z Processing issue 2/2: AaKSO9Dvr3C4QNlFGwVW
+2026-12-20T06:57:52.689Z Running tirion for AaKSO9Dvr3C4QNlFGwVW...
+2026-12-20T06:57:52.692Z Error fixing issue AaKSO9Dvr3C4QNlFGwVW: spawn tirion ENOENT
+2026-12-20T06:57:52.693Z Failed to fix issue AaKSO9Dvr3C4QNlFGwVW: spawn tirion ENOENT
+2026-12-20T06:57:52.693Z Morning report written to /Users/aryaman/Development/night-shift/runs/morning-report-2026-12-20.md
+2026-12-20T07:19:57.050Z No queued issues, fetching new ones...
+2026-12-20T07:19:57.563Z Scanned 2 safe issues for aryamanshrivastava_night-shift
+2026-12-20T07:19:57.564Z Processing issue 1/2: AaKSO9D0r3C4QNlFGwVX
+2026-12-20T07:19:57.565Z Running tirion for AaKSO9D0r3C4QNlFGwVX...
+2026-12-20T07:19:57.710Z Error fixing issue AaKSO9D0r3C4QNlFGwVX: Command failed: tirion --prompt Fix SonarQube issue AaKSO9D0r3C4QNlFGwVX in aryamanshrivastava_night-shift:index.js: Promises must be awaited, end with a call to .catch, end with a call to .then with a rejection handler or be explicitly marked as ignored with the `void` operator.
+error: the background service runs another build, with work under way in night-shift; once it ends, run `tirion` again, or `tirion service restart --interrupt` ends it now
+
+2026-12-20T07:19:57.710Z Failed to fix issue AaKSO9D0r3C4QNlFGwVX: Command failed: tirion --prompt Fix SonarQube issue AaKSO9D0r3C4QNlFGwVX in aryamanshrivastava_night-shift:index.js: Promises must be awaited, end with a call to .catch, end with a call to .then with a rejection handler or be explicitly marked as ignored with the `void` operator.
+error: the background service runs another build, with work under way in night-shift; once it ends, run `tirion` again, or `tirion service restart --interrupt` ends it now
+
+2026-12-20T07:19:57.711Z Processing issue 2/2: AaKSO9Dvr3C4QNlFGwVW
+2026-12-20T07:19:57.711Z Running tirion for AaKSO9Dvr3C4QNlFGwVW...
+2026-12-20T07:19:57.832Z Error fixing issue AaKSO9Dvr3C4QNlFGwVW: Command failed: tirion --prompt Fix SonarQube issue AaKSO9Dvr3C4QNlFGwVW in aryamanshrivastava_night-shift:src/state.js: Log Injection via unsanitized user input
+error: the background service runs another build, with work under way in night-shift; once it ends, run `tirion` again, or `tirion service restart --interrupt` ends it now
+
+2026-12-20T07:19:57.833Z Failed to fix issue AaKSO9Dvr3C4QNlFGwVW: Command failed: tirion --prompt Fix SonarQube issue AaKSO9Dvr3C4QNlFGwVW in aryamanshrivastava_night-shift:src/state.js: Log Injection via unsanitized user input
+error: the background service runs another build, with work under way in night-shift; once it ends, run `tirion` again, or `tirion service restart --interrupt` ends it now
+
+2026-12-20T07:19:57.834Z Morning report written to /Users/aryaman/Development/night-shift/runs/morning-report-2026-12-20.md
+2026-12-20T07:20:30.782Z No queued issues, fetching new ones...
+2026-12-20T07:20:31.242Z Scanned 2 safe issues for aryamanshrivastava_night-shift
+2026-12-20T07:20:31.244Z Processing issue 1/2: AaKSO9D0r3C4QNlFGwVX
+2026-12-20T07:20:31.244Z Running tirion for AaKSO9D0r3C4QNlFGwVX...
+2026-12-20T07:28:21.002Z Tirion finished for AaKSO9D0r3C4QNlFGwVX
+2026-12-20T07:28:21.008Z Running npm test to verify AaKSO9D0r3C4QNlFGwVX...
+2026-12-20T07:28:29.482Z Error fixing issue AaKSO9D0r3C4QNlFGwVX: Command failed: npm test
+
+2026-12-20T07:28:29.484Z Failed to fix issue AaKSO9D0r3C4QNlFGwVX: Command failed: npm test
+
+2026-12-20T07:28:29.485Z Processing issue 2/2: AaKSO9Dvr3C4QNlFGwVW
+2026-12-20T07:28:29.486Z Running tirion for AaKSO9Dvr3C4QNlFGwVW...
+2026-12-20T07:33:03.456Z Resuming from issue 2/2
+2026-12-20T07:33:03.462Z Processing issue 2/2: AaKSO9Dvr3C4QNlFGwVW
+2026-12-20T07:33:03.463Z Running tirion for AaKSO9Dvr3C4QNlFGwVW...
+2026-12-20T07:48:56.399Z Resuming from issue 2/2
+2026-12-20T07:48:56.406Z Processing issue 2/2: AaKSO9Dvr3C4QNlFGwVW
+2026-12-20T07:48:56.406Z Running tirion for AaKSO9Dvr3C4QNlFGwVW...
+2026-12-20T07:54:37.444Z Resuming from issue 2/2
+2026-12-20T07:54:37.450Z Processing issue 2/2: AaKSO9Dvr3C4QNlFGwVW
+2026-12-20T07:54:37.451Z Running tirion for AaKSO9Dvr3C4QNlFGwVW...
+2026-12-20T12:29:28.437Z Resuming from issue 2/2
+2026-12-20T12:29:28.443Z Processing issue 2/2: AaKSO9Dvr3C4QNlFGwVW
+2026-12-20T12:29:28.444Z Running tirion for AaKSO9Dvr3C4QNlFGwVW...
+2026-12-22T10:01:20.212Z Resuming from issue 2/2
+2026-12-22T10:01:20.218Z Processing issue 2/2: AaKSO9Dvr3C4QNlFGwVW
+2026-12-22T10:01:20.218Z Running tirion for AaKSO9Dvr3C4QNlFGwVW...
+2026-12-22T10:22:23.663Z Tirion finished for AaKSO9Dvr3C4QNlFGwVW
+2026-12-22T10:22:23.678Z Running npm test to verify AaKSO9Dvr3C4QNlFGwVW...
+2026-12-22T10:22:24.146Z Fix verified for AaKSO9Dvr3C4QNlFGwVW
+2026-12-22T10:22:24.146Z Fixed issue AaKSO9Dvr3C4QNlFGwVW
+2026-12-22T10:22:24.148Z Morning report written to /Users/aryaman/Development/night-shift/runs/morning-report-2026-12-22.md
+2026-12-22T10:45:44.338Z Starting NightWatch AI overnight shift (6.5h)
+2026-12-22T10:45:44.344Z Polling SonarCloud for open issues...
+2026-12-22T10:45:44.797Z Scanned 2 safe issues for aryamanshrivastava_night-shift
+2026-12-22T10:45:44.798Z Processing issue 1/2: AaKSO9D0r3C4QNlFGwVX
+2026-12-22T10:45:44.798Z Running tirion for AaKSO9D0r3C4QNlFGwVX...
+2026-12-22T19:55:32.770Z Starting NightWatch AI overnight shift (6.5h)
+2026-12-22T19:55:32.776Z Polling SonarCloud for open issues...
+2026-12-22T19:55:33.263Z Scanned 2 safe issues for aryamanshrivastava_night-shift
+2026-12-22T19:55:33.265Z Processing issue 1/2: AaKSO9D0r3C4QNlFGwVX
+2026-12-22T19:55:33.265Z Running tirion for AaKSO9D0r3C4QNlFGwVX...
+2026-12-22T20:09:30.390Z Tirion finished for AaKSO9D0r3C4QNlFGwVX
+2026-12-22T20:09:30.402Z Running npm test to verify AaKSO9D0r3C4QNlFGwVX...
+2026-12-22T20:09:30.921Z Fix verified for AaKSO9D0r3C4QNlFGwVX
+2026-12-22T20:09:30.922Z Fixed issue AaKSO9D0r3C4QNlFGwVX
+2026-12-22T20:09:30.924Z Processing issue 2/2: AaKSO9Dvr3C4QNlFGwVW
+2026-12-22T20:09:30.925Z Running tirion for AaKSO9Dvr3C4QNlFGwVW...
+2026-12-22T20:16:25.416Z Tirion finished for AaKSO9Dvr3C4QNlFGwVW
+2026-12-22T20:16:25.419Z Running npm test to verify AaKSO9Dvr3C4QNlFGwVW...
+2026-12-22T20:16:25.908Z Fix verified for AaKSO9Dvr3C4QNlFGwVW
+2026-12-22T20:16:25.908Z Fixed issue AaKSO9Dvr3C4QNlFGwVW
+2026-12-22T20:16:25.915Z Morning report written to /Users/aryaman/Development/night-shift/runs/morning-report-2026-12-22.md
+2026-12-22T20:16:25.916Z Shift active (369m remaining). Sleeping 30m before next scan...
+2026-12-22T21:59:16.197Z Polling SonarCloud for open issues...
+2026-12-22T21:59:17.755Z Scanned 2 safe issues for aryamanshrivastava_night-shift
+2026-12-22T21:59:17.758Z Processing issue 1/2: AaKSO9D0r3C4QNlFGwVX
+2026-12-22T21:59:17.758Z Running tirion for AaKSO9D0r3C4QNlFGwVX...
