@@ -1,4 +1,4 @@
-## Node.js Tech Debt Night Crew Plan
+## NightWatch-AI — Tech Debt Night Crew Plan
 
 ### 1. Scanner Agent
 - Fetches SonarQube Cloud issues for `aryamanshrivastava_night-shift` using @future-agi/omega-core's API integration.

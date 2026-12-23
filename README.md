@@ -1,6 +1,6 @@
-# NightWatch AI — Tech Debt Night Crew
+# NightWatch-AI — Tech Debt Night Crew
 
-An autonomous overnight agent team built for the **WeMakeDevs Night Shift Hackathon** (sponsored by **Sonar** and **Future AGI**). NightWatch AI monitors your SonarQube Cloud project, picks safe tech-debt issues, hands them to **Tirion** to fix, verifies the changes with tests, and leaves a **Morning Report** waiting for you.
+An autonomous overnight agent team built for the **WeMakeDevs Night Shift Hackathon** (sponsored by **Sonar** and **Future AGI**). NightWatch-AI monitors your SonarQube Cloud project, picks safe tech-debt issues, hands them to **Tirion** to fix, verifies the changes with tests, and leaves a **Morning Report** waiting for you.
 
 ## How the Agents Work
 
